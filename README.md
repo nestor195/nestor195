@@ -11,8 +11,8 @@ Desarrollador full stack con más de 10 años en PHP, JavaScript y MySQL. Hago A
 ## Otros proyectos
 
 - **[API REST con login y JWT](https://github.com/nestor195/api-rest-php-auth)**: PHP sin frameworks, refresh tokens con rotación y límite de intentos de login.
-- **[Mini CRM para freelancers](https://github.com/nestor195/mini-crm-freelancers)**: clientes, presupuestos y estados, con login y panel de métricas.
-- **[API de turnos y reservas](https://github.com/nestor195/turnos-reservas)**: reservas con código de confirmación y panel de administración.
+- **[Mini CRM para freelancers](https://github.com/nestor195/mini-crm-freelancers)** ([demo](https://mini-crm.great-site.net)): clientes, presupuestos y estados, con login y panel de métricas.
+- **[API de turnos y reservas](https://github.com/nestor195/turnos-reservas)** ([demo](https://turnos-reservas.great-site.net)): reservas con código de confirmación y panel de administración.
 
 ## Stack
 
