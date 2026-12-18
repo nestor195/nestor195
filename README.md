@@ -17,3 +17,7 @@ Desarrollador full stack con más de 10 años en PHP, JavaScript y MySQL. Hago A
 ## Stack
 
 PHP 8, MySQL y MariaDB, JavaScript sin frameworks, APIs REST, AWS Amplify, Firebase, SQLite, HTML y CSS.
+
+## Contacto
+
+Mi perfil: [LinkedIn](https://www.linkedin.com/in/nestor-taborda/).
